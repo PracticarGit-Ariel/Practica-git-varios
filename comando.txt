@@ -1,0 +1,1000 @@
+ 1111  ssh-add ~/.ssh/proyecto_Git
+ 1112  ssh-add -l
+ 1113  clear
+ 1114  git commit -m "actualizando sub" -S
+ 1115  ls
+ 1116  ls -la
+ 1117  clear
+ 1118  git remote -vv
+ 1119  eval $(ssh-agent -s)
+ 1120  ssh-add ~/.ssh/id_ed25519
+ 1121  ssh-add -l
+ 1122  git commit -m "actualizando sub" -S
+ 1123  clear
+ 1124  git config --global commit.gpgsign
+ 1125  git config --global commit.gpgsign false
+ 1126  git commit -m "actualizando sub"
+ 1127  clear
+ 1128  git status
+ 1129  ls
+ 1130  git status
+ 1131  clear
+ 1132  git submodule status
+ 1133  git ls-tree HEAD
+ 1134  clear
+ 1135  cd practicanode
+ 1136  git checkout main
+ 1137  ls
+ 1138  clear
+ 1139  git status
+ 1140  clear
+ 1141  git log --oneline -1
+ 1142  git log --oneline -6
+ 1143  cd ..
+ 1144  clear
+ 1145  ls
+ 1146  cd practicanode
+ 1147  git log --oneline -6
+ 1148  cd ..
+ 1149  git submodule status
+ 1150  git submodule update --remote
+ 1151  clear
+ 1152  git submodule update --remote
+ 1153  git submodule status
+ 1154  git ls-tree HEAD
+ 1155  clear
+ 1156  git status
+ 1157  cd practicanode
+ 1158  git log --oneline -7
+ 1159  cd ..
+ 1160  clear
+ 1161  git log --oneline -5
+ 1162  git status
+ 1163  git log --oneline -6 origin/main
+ 1164  cd practicanode
+ 1165  git log --oneline -6 origin/main
+ 1166  cd ..
+ 1167  git log --oneline -8
+ 1168  cd ubuntu
+ 1169  cd practicanode
+ 1170  clear
+ 1171  git merge origin/main
+ 1172  git log --oneline -6 origin/main
+ 1173  git log --oneline -6 origin/HEAD
+ 1174  git merge origin/HEAD
+ 1175  cd ..
+ 1176  git ls-tree HEAD
+ 1177  cd ..
+ 1178  cd ubuntu
+ 1179  clear
+ 1180  cd practicanode
+ 1181  git log --oneline -6 origin/HEAD
+ 1182  git status
+ 1183  git merge origin/HEAD
+ 1184  git ls-tree HEAD
+ 1185  clear
+ 1186  ls
+ 1187  git ls-tree HEAD
+ 1188  git log --oneline -6 origin/HEAD
+ 1189  git checkout main
+ 1190  clear
+ 1191  git log --oneline -6 origin/HEAD
+ 1192  cd ..
+ 1193  git ls-tree HEAD
+ 1194  cd ..
+ 1195  clear
+ 1196  ls
+ 1197  cd ubuntu
+ 1198  ls
+ 1199  git status
+ 1200  clear
+ 1201  git config --global commit.gpgsign true
+ 1202  git add .
+ 1203  git commit -m "seguimos con sub" -S
+ 1204  git remote -vv
+ 1205  cd ..
+ 1206  ls
+ 1207  cd unix
+ 1208  clear
+ 1209  ls
+ 1210  cd ubuntu
+ 1211  git status
+ 1212  ls
+ 1213  echo "submodulo" >> traer.txt
+ 1214  git add .
+ 1215  clear
+ 1216  git commit -m "seguimos con sub" -S
+ 1217  git config --global user.gpgingkey
+ 1218  git config --global --list
+ 1219  git config --list
+ 1220  clear
+ 1221  git config --global user.signingkey
+ 1222  git commit -m "seguimos con sub" -S
+ 1223  gpg --list-secret-keys
+ 1224  clear
+ 1225  ls ~/.ssh
+ 1226  cat id_ed25519
+ 1227  git commit -m "seguimos con sub" -S
+ 1228  clear
+ 1229  history | grep "export GPG"
+ 1230  export GPG_TTY=$(tty)
+ 1231  git commit -m "seguimos con sub" -S
+ 1232  export GPG_TTY=$(tty)
+ 1233  git commit -m "seguimos con sub" -S
+ 1234  set GPG_TTY (tty)
+ 1235  gpgconf --kill gpg-agent
+ 1236  export GPG_TTY=$(tty)
+ 1237  git commit -m "seguimos con sub" -S
+ 1238  ls
+ 1239  cd practicaGit
+ 1240  ls
+ 1241  cd ubuntu
+ 1242  ls
+ 1243  clear
+ 1244  git status
+ 1245  export GPG_TTY=$(tty)
+ 1246  git commit -m "seguimos con sub" -S
+ 1247  clear
+ 1248  ls
+ 1249  cd proyecto-git
+ 1250  history | grep "aux"
+ 1251  clear
+ 1252  ls
+ 1253  cd ..
+ 1254  ls
+ 1255  cd practicaGit
+ 1256  ls
+ 1257  cd ubuntu
+ 1258  ls
+ 1259  cd practicanode
+ 1260  ls
+ 1261  clear
+ 1262  git status
+ 1263  git log --oneline -1
+ 1264  cd ..
+ 1265  git ls-tree HEAD
+ 1266  clear
+ 1267  cd ubuntu
+ 1268  ls
+ 1269  cd practicanode
+ 1270  clear
+ 1271  git fetch
+ 1272  git status
+ 1273  git merge origin/main
+ 1274  clear
+ 1275  export GPG_TTY=$(tty)
+ 1276  git merge --abort
+ 1277  git merge origin/main
+ 1278  git status
+ 1279  git push
+ 1280  clear
+ 1281  git status
+ 1282  git log --oneline -1
+ 1283  cd ..
+ 1284  git diff --submodule
+ 1285  clear
+ 1286  git diff --submodule
+ 1287  git submodule status
+ 1288  git ls-tree -r HEAD
+ 1289  clear
+ 1290  git status
+ 1291  git submodule status
+ 1292  git ls-tree HEAD
+ 1293  clear
+ 1294  git ls-tree HEAD
+ 1295  clear
+ 1296  git add .
+ 1297  git commit -m "uso de git diff --submodule, git ls-tree HEAD" -S
+ 1298  git ls-tree HEAD
+ 1299  clear
+ 1300  cd practicanode
+ 1301  git log --oneline -1
+ 1302  git log -p -1
+ 1303  clear
+ 1304  ls
+ 1305  cd ..
+ 1306  ls
+ 1307  clear
+ 1308  ls -la
+ 1309  cat .gitmodules
+ 1310  clear
+ 1311  cat .git/config
+ 1312  clear
+ 1313  cat .gitmodules
+ 1314  cat .git/config
+ 1315  clear
+ 1316  git config -f .gitmodules submodule.practicagit.branch main
+ 1317  cat .gitmodules
+ 1318  clear
+ 1319  git diff
+ 1320  clear
+ 1321  git status
+ 1322  git add .
+ 1323  clear
+ 1324  git commit -m "hemos usado git config -f .gitmodules submodule.practicanode.branch main" -S
+ 1325  git status
+ 1326  clear
+ 1327  git ls-tree HEAD
+ 1328  git submodule status
+ 1329  cd practicanode
+ 1330  clear
+ 1331  git log --oneline -1
+ 1332  cd ..
+ 1333  clear
+ 1334  git log -p --submodule
+ 1335  clear
+ 1336  git status
+ 1337  git push
+ 1338  clear
+ 1339  git pull
+ 1340  clear
+ 1341  git push
+ 1342  git pull --rebase
+ 1343  git add practicanode
+ 1344  git rebase --continue
+ 1345  git add .
+ 1346  git rebase --continue
+ 1347  clear
+ 1348  git push
+ 1349  git status
+ 1350  clear
+ 1351  git submodule status
+ 1352  git ls-tree HEAD
+ 1353  git diff --submodule
+ 1354  clear
+ 1355  git log -p --submodule
+ 1356  clear
+ 1357  git submodule status
+ 1358  git ls-tree HEAD
+ 1359  clear
+ 1360  git submodule update
+ 1361  git ls-tree HEAD
+ 1362  clear
+ 1363  git submodule status
+ 1364  git diff --submodule
+ 1365  clear
+ 1366  cd practicanode
+ 1367  ls
+ 1368  git branch
+ 1369  cd ..
+ 1370  git branch
+ 1371  git checkout tres
+ 1372  clear
+ 1373  ls
+ 1374  git submodule update --remote --merge
+ 1375  git status
+ 1376  git add .
+ 1377  git submodule update --init --recursive
+ 1378  clear
+ 1379  ls
+ 1380  git submodule status
+ 1381  git switch main
+ 1382  clear
+ 1383  git branch
+ 1384  git checkout dos
+ 1385  git status
+ 1386  clear
+ 1387  ls -la
+ 1388  clear
+ 1389  git submodule update --remote --merge
+ 1390  git status
+ 1391  git add .
+ 1392  git commit -m "dos" -S
+ 1393  clear
+ 1394  git ls-tree HEAD
+ 1395  cd practicanode
+ 1396  cd ..
+ 1397  clear
+ 1398  git checkout main
+ 1399  git branch
+ 1400  git checkout copiados
+ 1401  clear
+ 1402  git status
+ 1403  ls -la
+ 1404  clear
+ 1405  ls -la
+ 1406  cd practicanode
+ 1407  ls
+ 1408  git log --oneline -1
+ 1409  clear
+ 1410  cd ..
+ 1411  ls -la
+ 1412  git switch main
+ 1413  clear
+ 1414  git checkout --recuse-submodules copiados
+ 1415  clear
+ 1416  git checkout --recurse-submodules copiados
+ 1417  git status
+ 1418  ls -la
+ 1419  clear
+ 1420  git switch main
+ 1421  ls -la
+ 1422  clear
+ 1423  git checkout copiados --recurse-submodules
+ 1424  ls -la
+ 1425  cd ..
+ 1426  clear
+ 1427  ls
+ 1428  cd ubuntu
+ 1429  git switch main
+ 1430  git switch tres
+ 1431  ls -la
+ 1432  git switch main
+ 1433  clear
+ 1434  ls
+ 1435  ls -la
+ 1436  exit
+ 1437  ls
+ 1438  cd practicaGit
+ 1439  ls
+ 1440  cd ubuntu
+ 1441  ls
+ 1442  clear
+ 1443  git status
+ 1444  git reflog
+ 1445  clear
+ 1446  git branch --lost-found
+ 1447  clear
+ 1448  git fsck --lost-found
+ 1449  git reflog expire --expire=now --all
+ 1450  git reflog
+ 1451  git for-each-ref --format='delete %(refname) /refs/original | git update-ref ---stdin
+ 1452  '
+ 1453  clear
+ 1454  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref ---stdin
+ 1455  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdin
+ 1456  clear
+ 1457  git fsck --full
+ 1458  git fsck --dangling
+ 1459  clear
+ 1460  git gc --prune=now --aggressive
+ 1461  git fsck --full
+ 1462  clear
+ 1463  ls
+ 1464  git status
+ 1465  clear
+ 1466  git submodule status
+ 1467  git ls-tree -r HEAD
+ 1468  cd practicanode
+ 1469  git log -p -1
+ 1470  clear
+ 1471  git log --oneline -1
+ 1472  cd ..
+ 1473  git ls-tree -r HEAD
+ 1474  cd practicanode
+ 1475  git log --oneline -1
+ 1476  git log --oneline -5
+ 1477  git status
+ 1478  clear
+ 1479  git status
+ 1480  git log -p --submodule
+ 1481  clear
+ 1482  git log --oneline head
+ 1483  git log --oneline HEAD
+ 1484  clear
+ 1485  git status
+ 1486  git submodule update --remote --rebase
+ 1487  git status
+ 1488  git diff --submodule
+ 1489  git ls-tree HEAD
+ 1490  clear
+ 1491  git checkout main
+ 1492  git log --oneline -1
+ 1493  git status
+ 1494  cd ..
+ 1495  git status
+ 1496  clear
+ 1497  git ls-tree HEAD
+ 1498  ls
+ 1499  clear
+ 1500  git branch
+ 1501  git switch copiados --recurse-submodule
+ 1502  ls
+ 1503  git status
+ 1504  clear
+ 1505  ls -la
+ 1506  git switch main
+ 1507  clear
+ 1508  ls
+ 1509  clear
+ 1510  ls
+ 1511  cd practicaGit
+ 1512  ls
+ 1513  cd ubuntu
+ 1514  git log -p --submodule
+ 1515  clear
+ 1516  git diff
+ 1517  git status
+ 1518  git branch
+ 1519  git switch tres --recurse-modules
+ 1520  git switch tres --recurse-submodules
+ 1521  ls
+ 1522  clear
+ 1523  git switch main
+ 1524  git push --recurse-submodules=check
+ 1525  ls
+ 1526  git branch
+ 1527  git switch dos
+ 1528  ls
+ 1529  clear
+ 1530  git status
+ 1531  git remote -v
+ 1532  git push origin dos --recurse-submodules=check
+ 1533  ls
+ 1534  clear
+ 1535  ls -la
+ 1536  git push origin dos --recurse-submodules=check
+ 1537  clear
+ 1538  git pull --rebase
+ 1539  git push -u origin dos
+ 1540  git pull --rebase
+ 1541  git pull
+ 1542  clear
+ 1543  git pull origin dos
+ 1544  git pull --rebase origin dos
+ 1545  git add .
+ 1546  git add practicanode
+ 1547  git rebase --continue
+ 1548  git add .
+ 1549  clear
+ 1550  ls
+ 1551  ls -la
+ 1552  clear
+ 1553  git add .
+ 1554  cd practicanode
+ 1555  pwd
+ 1556  git add .
+ 1557  git rebase --abort
+ 1558  clear
+ 1559  ls
+ 1560  git branch
+ 1561  git log --oneline -1
+ 1562  cd ..
+ 1563  git ls-tree HEAD
+ 1564  clear
+ 1565  ls
+ 1566  cd practicanode
+ 1567  ls
+ 1568  git pull
+ 1569  cd ..
+ 1570  clear
+ 1571  git submodule update --init --recursive
+ 1572  clear
+ 1573  git ls-tree HEAD
+ 1574  git submodule status
+ 1575  cd practicanode
+ 1576  ls
+ 1577  git checkout main
+ 1578  clear
+ 1579  ls
+ 1580  git log --oneline -1
+ 1581  cd ..
+ 1582  git status
+ 1583  git submodule status
+ 1584  git push origin dos --recurse-submodules=check
+ 1585  clear
+ 1586  git pull
+ 1587  git pull origin dos
+ 1588  git pull --rebase origin dos
+ 1589  git add practicanode
+ 1590  git rebase --continue
+ 1591  export GPG_TTY=$(tty)
+ 1592  clear
+ 1593  git rebase --continue
+ 1594  clear
+ 1595  git status
+ 1596  ls
+ 1597  cd practicaGit
+ 1598  clear
+ 1599  ls
+ 1600  cd ubuntu
+ 1601  tree -h
+ 1602  ps aux
+ 1603  vim datos.dat &
+ 1604  clear
+ 1605  ps aux
+ 1606  kill -9 728
+ 1607  ps aux
+ 1608  clear
+ 1609  df -h
+ 1610  clear
+ 1611  git status
+ 1612  git branch -
+ 1613  clear
+ 1614  git  branch
+ 1615  git branch -r
+ 1616  clear
+ 1617  git branch
+ 1618  git switch main
+ 1619  clear
+ 1620  git status
+ 1621  git submodule status
+ 1622  git ls-tree HEAD
+ 1623  cd practicanode
+ 1624  git log --oneline -1
+ 1625  cd ..
+ 1626  git submodule status
+ 1627  clear
+ 1628  git log -p -1 --oneline --submodule
+ 1629  clear
+ 1630  export GPG_TTY=$(tty)
+ 1631  git commit -m "commit de puta" -S
+ 1632  git add .
+ 1633  git commit -m "commit de puta" -S
+ 1634  git submodule status
+ 1635  git ls-tree HEAD
+ 1636  clear
+ 1637  git log --oneline --submodule
+ 1638  clear
+ 1639  git los -p --oneline --submodule
+ 1640  git remote -v
+ 1641  cd ..
+ 1642  ls
+ 1643  cd unix
+ 1644  git remote -v
+ 1645  cd ..
+ 1646  ls
+ 1647  cd ..
+ 1648  ls
+ 1649  cd entrega_final
+ 1650  git branch -v
+ 1651  cd ..
+ 1652  cd proyecto-git
+ 1653  git branch -v
+ 1654  git remote -v
+ 1655  clear
+ 1656  git symbolic-ref --short HEAD
+ 1657  git rev-parse --abbrev-ref HEAD
+ 1658  git rev-list --count HEAD
+ 1659  git rev-parse --short --show-toplevel HEAD
+ 1660  clear
+ 1661  git diff
+ 1662  clear
+ 1663  git reflog 
+ 1664  git fsck --lost-found
+ 1665  git fsck --full
+ 1666  git fsck --dangling
+ 1667  git clean -nf
+ 1668  git clear -nd
+ 1669  clear
+ 1670  git clean -nd
+ 1671  git clean -nfdx
+ 1672  git clean -f
+ 1673  clear
+ 1674  git clean -nf
+ 1675  clear
+ 1676  git gc --prune=now --aggressive
+ 1677  git reflog
+ 1678  git reflog expire --expire=now --all
+ 1679  git reflog
+ 1680  clear
+ 1681  git log -p --oneline
+ 1682  clear
+ 1683  git log --oneline --abbrev-commit HEAD
+ 1684  clear
+ 1685  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdin
+ 1686  ls
+ 1687  git status
+ 1688  git branch 
+ 1689  git diff tres
+ 1690  clear
+ 1691  pwd
+ 1692  ls
+ 1693  clear
+ 1694  ls
+ 1695  cd practica
+ 1696  clear
+ 1697  cd practicaGit
+ 1698  ls
+ 1699  cd ubuntu
+ 1700  git status
+ 1701  git branch
+ 1702  clear
+ 1703  ls
+ 1704  git submodule status
+ 1705  git ls-tree HEAD
+ 1706  clear
+ 1707  cd practicanode
+ 1708  ls
+ 1709  git status
+ 1710  git log --oneline -1
+ 1711  cd ..
+ 1712  git ls-tree HEAD
+ 1713  clear
+ 1714  git status
+ 1715  cd practicanode
+ 1716  ls
+ 1717  unix2dos datos.txt
+ 1718  git status
+ 1719  git add .
+ 1720  clear
+ 1721  export GPG_TTY=$(tty)
+ 1722  git commit -m "practica viernes submodulos" -S
+ 1723  git status
+ 1724  git log --oneline -1
+ 1725  clear
+ 1726  ls
+ 1727  echo "seguimos" >> datos.txt
+ 1728  git add .
+ 1729  ls
+ 1730  clear
+ 1731  git status
+ 1732  git commit -m "seguimos " -S
+ 1733  cd ..
+ 1734  clear
+ 1735  git push --recurse-submodules=check
+ 1736  ls
+ 1737  clear
+ 1738  git status
+ 1739  git add .
+ 1740  git commit -m "vamos" -S
+ 1741  git status
+ 1742  clear
+ 1743  git status
+ 1744  git ls-tree HEAD
+ 1745  git submodule status
+ 1746  cd practicanode
+ 1747  git log --oneline -1
+ 1748  clear
+ 1749  git status
+ 1750  cd ..
+ 1751  git status
+ 1752  clear
+ 1753  git push --recurse-submodules=check
+ 1754  clear
+ 1755  git status
+ 1756  cd practicanode
+ 1757  git status
+ 1758  cd ..
+ 1759  ls
+ 1760  git push --recurse-submodules=check
+ 1761  clear
+ 1762  git push --recurse-submodules=check
+ 1763  clear
+ 1764  cd practicanode
+ 1765  git branch
+ 1766  cd ..
+ 1767  git branch
+ 1768  git remote -v
+ 1769  clear
+ 1770  git push origin main --recurse-submodules=on-demand
+ 1771  clear
+ 1772  git symbolic-ref --short HEAD
+ 1773  git symbolic-ref HEAD
+ 1774  clear
+ 1775  git --abbrev-ref HEAD
+ 1776  git rev-parse --abbrev-ref HEAD
+ 1777  clear
+ 1778  git rev-parse --abbrev-ref HEAD
+ 1779  git rev-list --count HEAD
+ 1780  git log --pretty="%h %G %aN %s"
+ 1781  clear
+ 1782  git log --show-signature 2>&1 | grep -c "Good signature"
+ 1783  git log --pretty="%h %G %aN %s"
+ 1784  clear
+ 1785  git log --pretty="%h %G %aN %s" HEAD
+ 1786  clear
+ 1787  git log --show-signature 2>&1 | grep -c "Good signature"
+ 1788  git log --show-signature 2>&1 | grep -c "Good signature" --all
+ 1789  git log --all --show-signature 2>&1 | grep -c "Good signature"
+ 1790  git log --oneline
+ 1791  clear
+ 1792  git log --oneline main
+ 1793  clear
+ 1794  git log --oneline | wc -l
+ 1795  git log --oneline main | wc -l
+ 1796  git log --show-signature 2>&1 | grep -c "Good signature"
+ 1797  cd practicanode
+ 1798  git log --oneline HEAD
+ 1799  clear
+ 1800  git log main --oneline | wc -l
+ 1801  git log --oneline --submodules | wc -l
+ 1802  git log --oneline --submodule | wc -l
+ 1803  cd practicanode
+ 1804  clear
+ 1805  ls
+ 1806  git log --oneline head | wc -l
+ 1807  git log --oneline HEAD | wc -l
+ 1808  git log --oneline --submodules | wc -l
+ 1809  git log --oneline
+ 1810  cd .. 
+ 1811  git log --oneline
+ 1812  clear
+ 1813  ls
+ 1814  git status
+ 1815  clear
+ 1816  git log --oneline
+ 1817  clear
+ 1818  git log --pretty="%h %G? %aN %s"
+ 1819  git log --pretty="%h %G %aN %s"
+ 1820  clear
+ 1821  git reflog
+ 1822  git fsck --full
+ 1823  git fsck --dangling
+ 1824  clear
+ 1825  git fsck --lost-found HEAD
+ 1826  git fsck --lost-found --all
+ 1827  git fsck --lost-found 
+ 1828  clear
+ 1829  git fsck --lost-found HEAD
+ 1830  git gc
+ 1831  git reflog
+ 1832  clear
+ 1833  git fsck --full
+ 1834  git fsck --dangling
+ 1835  git fsck --full HEAD
+ 1836  clear
+ 1837  git fsck --dangling HEAD
+ 1838  git gc --prune=now
+ 1839  clear
+ 1840  git reflog
+ 1841  git fsck --full HEAD
+ 1842  clear
+ 1843  git fsck --dangling HEAD
+ 1844  git gc --prune=now --aggressive
+ 1845  git reflog
+ 1846  clear
+ 1847  git fsck --full HEAD
+ 1848  git fsck --dangling HEAD
+ 1849  clear
+ 1850  git fsck --lost-found 
+ 1851  git fsck --lost-found HEAD
+ 1852  clear
+ 1853  git reflog expire --expire=now --all
+ 1854  git reflog
+ 1855  git fsck --lost-found HEAD
+ 1856  git fsck --full HEAD
+ 1857  clear
+ 1858  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdind
+ 1859  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdin
+ 1860  clear
+ 1861  git reflog HEAD
+ 1862  git fsck --full HEAD
+ 1863  git reflog expire --expire-unreachable=now --all
+ 1864  git fsck --full HEAD
+ 1865  git gc --prune=now
+ 1866  git fsck --full HEAD
+ 1867  git gc --prune=now --aggressive
+ 1868  git fsck --full HEAD
+ 1869  clear
+ 1870  git gc --prune=now
+ 1871  git fsck --full HEAD
+ 1872  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdin
+ 1873  git fsck --full HEAD
+ 1874  git reflog expire --expire=now --all
+ 1875  git gc --prune=now --aggressive
+ 1876  git fsck --full HEAD
+ 1877  clear
+ 1878  git fsck --full HeAD
+ 1879  git tag -d 849b7bc
+ 1880  git tag
+ 1881  clear
+ 1882  git tag -d 115ec1445c2616570ba6de2a2e2a0ec0e03a9db1
+ 1883  git show 115ec1445c2616570ba6de2a2e2a0ec0e03a9db1
+ 1884  git branch --contains 4e6961a
+ 1885  git tag -D 115ec1445c2616570ba6de2a2e2a0ec0e03a9db1
+ 1886  clear
+ 1887  git show 115ec1445c2616570ba6de2a2e2a0ec0e03a9db1
+ 1888  git tag -d v0.0.4
+ 1889  clear
+ 1890  git fsck --lost-found HEAD
+ 1891  git branch --contains 849b7bc
+ 1892  git show 849b7bc
+ 1893  git tag -d v0.0.2
+ 1894  git fsck --lost-found HEAD
+ 1895  git reflog expire --expire=now --all
+ 1896  git fsck --lost-found HEAD
+ 1897  clear
+ 1898  git gc --prune=now --aggressive
+ 1899  git fsck --lost-found HEAD
+ 1900  git for-each-ref --format='delete %(refname)' /refs/original | git update-ref --stdin
+ 1901  git fsck --lost-found HEAD
+ 1902  clear
+ 1903  git tag
+ 1904  clear
+ 1905  git fsck --lost-found HEAD
+ 1906  git show 4a1fc56
+ 1907  clear
+ 1908  git tag -d v0.0.3
+ 1909  git tag
+ 1910  git show v0.0.5
+ 1911  clear
+ 1912  git fsck --full HEAD
+ 1913  git show 0e8e8ee
+ 1914  git show 1041fbc
+ 1915  git fsck --full HEAD
+ 1916  git show 19ed1d4
+ 1917  clear
+ 1918  git branch --contains 19ed1d4
+ 1919  git branch --contains 1041fbc
+ 1920  clear
+ 1921  git fsck --full HEAD
+ 1922  clear
+ 1923  ls
+ 1924  cd practicaGit
+ 1925  ls
+ 1926  cd ubuntu
+ 1927  ls
+ 1928  clear
+ 1929  git status
+ 1930  git branch -vv
+ 1931  git remote show origin
+ 1932  clear
+ 1933  git status
+ 1934  git remote -v
+ 1935  git log --oneline | wc -l
+ 1936  git branch
+ 1937  git log --oneline tres | wc -l
+ 1938  git log --oneline dos | wc -l
+ 1939  git log --oneline copiados | wc -l
+ 1940  clear
+ 1941  ls
+ 1942  vim datos.txt &
+ 1943  vim vario.vari
+ 1944  fg %1
+ 1945  jobs
+ 1946  jobs -l
+ 1947  kill %1
+ 1948  jobs -l
+ 1949  kill %1
+ 1950  killer %1
+ 1951  clear
+ 1952  kill -9 %1
+ 1953  jobs -l
+ 1954  kill -9 1307
+ 1955  jobs -l
+ 1956  clear
+ 1957  ps aux
+ 1958  clear
+ 1959  tree -h
+ 1960  df -h
+ 1961  clear
+ 1962  whoami
+ 1963  pwd
+ 1964  echo ~
+ 1965  clear
+ 1966  ls -a
+ 1967  ls -la
+ 1968  clear
+ 1969  ls -ls
+ 1970  ls -s
+ 1971  ls -l
+ 1972  clear
+ 1973  ls -h
+ 1974  ls -lh
+ 1975  ls l
+ 1976  ls -l
+ 1977  clear
+ 1978  whoami
+ 1979  clear
+ 1980  history
+ 1981  clear
+ 1982  history | grep "git"
+ 1983  ls
+ 1984  cp ariel.txt /mnt/d
+ 1985  ls /
+ 1986  ls /dev
+ 1987  ls /dev/sda
+ 1988  ls /
+ 1989  ls /mnt
+ 1990  clear
+ 1991  ls /
+ 1992  ls /dev
+ 1993  ls /dev/sda
+ 1994  ls /dev/sda/dev/sda
+ 1995  ls /dev/sda -la
+ 1996  clear
+ 1997  exit
+ 1998  clear
+ 1999  ls
+ 2000  cd practicaUnix
+ 2001  ls
+ 2002  cat datos.dat
+ 2003  head datos.dat
+ 2004  more datos.dat
+ 2005  clear
+ 2006  whoami
+ 2007  pwd
+ 2008  ls
+ 2009  ls datos
+ 2010  ls varios
+ 2011  clear
+ 2012  read -p "Ingrese información:" info | echo $info >> informacion.inf
+ 2013  ls
+ 2014  cat información.inf
+ 2015  cat informaion.inf
+ 2016  ls
+ 2017  file informacion.inf
+ 2018  rm -f informacion.inf
+ 2019  ls
+ 2020  clear
+ 2021  read -p "Ingrese información:" info | echo $info >> mas.txt
+ 2022  ls
+ 2023  cat mas.txt
+ 2024  file mas.txt
+ 2025  echo $info
+ 2026  read -p "nombre" info
+ 2027  echo $info
+ 2028  clear
+ 2029  read -p "ingrese datos: " info | echo "$info" >> mas.txt
+ 2030  cat mas.txt
+ 2031  echo info
+ 2032  echo "$info"
+ 2033  echo $info
+ 2034  clear
+ 2035  read -p "ingrese datos: " ingreso | echo "$ingreso" > mas.txt
+ 2036  cat mas.txt
+ 2037  read -p "Ingrese datos: " ingreso 2>&1 | echo "$ingreso" > mas.txt
+ 2038  cat mas.txt
+ 2039  read -p "Ingrese datos: " ingreso > mas.txt
+ 2040  cat mas.txt
+ 2041  read -p "Ingrese datos: " ingreso && echo "$ingreso" > mas.txt
+ 2042  cat mas.txt
+ 2043  clear
+ 2044  cat mas.txt
+ 2045  clear
+ 2046  read -p "Ingresa tu nombre: " info && echo $info > mas.txt
+ 2047  cat mas.txt
+ 2048  file mas.txt
+ 2049  dos2unix mas.txt
+ 2050  file mas.txt
+ 2051  unix2dos mas.txt
+ 2052  clear
+ 2053  ps aux
+ 2054  clear
+ 2055  jobs -l
+ 2056  tree -h
+ 2057  df -h
+ 2058  clear
+ 2059  ls
+ 2060  find . -name datos.dat
+ 2061  ls
+ 2062  ls | wc -l
+ 2063  clear
+ 2064  vim mas.txt &
+ 2065  jobs -l
+ 2066  jobs
+ 2067  fg %1
+ 2068  ps aux
+ 2069  clear
+ 2070  tree -h
+ 2071  df -h
+ 2072  ls /mnt/e
+ 2073  ls /mnt/d
+ 2074  cat /mnt/d/cargar.sh
+ 2075  clear
+ 2076  df -h
+ 2077  clear
+ 2078  ls /mnt/d
+ 2079  rm -f /mnt/d/modulo4.txt
+ 2080  ls /mnt/d
+ 2081  rm -f /mnt/d/modulo3.txt
+ 2082  clear
+ 2083  ls /mnt/d
+ 2084  rm -f practica1-2.txt desafio_final.txt
+ 2085  ls /mnt/d
+ 2086  rm -f practica1-2.txt
+ 2087  ls /mnt/d
+ 2088  clear
+ 2089  ls /mnt/d
+ 2090  rm -f /mnt/d/desafio_final.txt practica1-2.txt
+ 2091  ls /mnt/d
+ 2092  rm /mnt/d/practica1-2.txt
+ 2093  clear
+ 2094  ls /mnt/d
+ 2095  clear
+ 2096  jobs -l
+ 2097  kill -9 1581
+ 2098  jobs -l
+ 2099  clear
+ 2100  ls
+ 2101  cat ver.sh
+ 2102  clear
+ 2103  man unix2dos
+ 2104  ls
+ 2105  tail datos.dat
+ 2106  tail mas.txt
+ 2107  head mas.txt
+ 2108  less mas.txt
+ 2109  clear
+ 2110  history > comando.txt
